@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - Malewana Ayurvedic College</title>
+  <meta name="description" content="Learn about Malewana Ayurvedic College's history, mission, and dedicated team of Ayurvedic professionals.">
+  <!-- Global Styles -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Page-specific styles -->
+  <link rel="stylesheet" href="course.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Animate on Scroll -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+
+<style>
+        body {
+            user-select: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+        }
+    </style>
+
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-icon">
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="sticky-header">
+    <div class="header-container">
+      <div class="logo">
+       <div class="logo-text">
+          <h1>මලේවාන </h1>
+          <p>ආයුර්වේද විද්‍යාලය</p>
+        </div>
+      </div>
+
+      <button class="menu-btn" aria-label="Toggle navigation menu" onclick="toggleSidebar()">
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+
+   <nav class="main-nav">
+        <a href="index-si.html" data-page="index" class="nav-link active"><span>මුල් පිටුව</span></a>
+        <a href="aboutus-si.html" data-page="aboutus" class="nav-link"><span>අපි ගැන</span></a>
+        <a href="services-si.html" data-page="services" class="nav-link"><span>සේවාවන්</span></a>
+        <a href="courses-si.html" data-page="courses" class="nav-link"><span>පාචමාලා</span></a>
+        <a href="contact-si.html" data-page="contact" class="nav-link"><span>සම්බන්ධ වන්න</span></a>
+        <a href="gallery-si.html" data-page="gallery" class="nav-link"><span>ගැලරිය</span></a>
+        <div class="lang-switcher">
+          <select class="lang-select" onchange="changeLanguage(this.value)" aria-label="Language selector">
+            <option value="en">EN</option>
+            <option value="si">සිං</option>
+          </select>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <button class="close-btn" aria-label="Close sidebar" onclick="toggleSidebar()">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+  <div class="sidebar-nav">
+       <a href="index-si.html" data-page="index" class="nav-link active"><span>මුල් පිටුව</span></a>
+        <a href="aboutus-si.html" data-page="aboutus" class="nav-link"><span>අපි ගැන</span></a>
+        <a href="services-si.html" data-page="services" class="nav-link"><span>සේවාවන්</span></a>
+        <a href="courses-si.html" data-page="courses" class="nav-link"><span>පාචමාලා</span></a>
+        <a href="contact-si.html" data-page="contact" class="nav-link"><span>සම්බන්ධ වන්න</span></a>
+        <a href="gallery-si.html" data-page="gallery" class="nav-link"><span>ගැලරිය</span></a>
+      <div class="sidebar-lang">
+        <select class="lang-select" onchange="changeLanguage(this.value)" aria-label="Language selector">
+          <option value="en">EN</option>
+          <option value="si">සිං</option>
+        </select>
+      </div>
+    </div>
+    <div class="sidebar-footer">
+      <div class="sidebar-social">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+      <p>© 2025 Malewana Ayurvedic College</p>
+    </div>
+  </div>>
+
+
+
+<div class="courses-wrapper">
+<!-- MAIN COURSES SECTION -->
+  <section class="course-categories">
+    <div class="category-filter">
+      <button class="filter-btn active" data-filter="all">All Programs</button>
+      <button class="filter-btn" data-filter="diploma">Diploma Courses</button>
+      <button class="filter-btn" data-filter="degree">Degree Programs</button>
+      <button class="filter-btn" data-filter="certificate">Certifications</button>
+    </div>
+
+    <div class="course-grid">
+      <!-- Course 1 -->
+      <div class="course-card" data-category="degree">
+        <div class="course-badge">BAMS</div>
+        <div class="course-image" style="background-image: url('https://i.ibb.co/0XqT3Z0/ayurvedic-herbs-pattern.png')"></div>
+        <div class="course-content">
+          <h3>Bachelor of Ayurvedic Medicine & Surgery</h3>
+          <div class="course-meta">
+            <span><i class="fas fa-clock"></i> 5.5 Years</span>
+            <span><i class="fas fa-certificate"></i> Degree</span>
+          </div>
+          <p>Comprehensive training in Ayurvedic principles, diagnosis, and treatment methodologies.</p>
+          <div class="course-details">
+            <h4>Curriculum Includes:</h4>
+            <ul>
+              <li>Ashtanga Ayurveda (8 branches)</li>
+              <li>Modern anatomy integration</li>
+              <li>Clinical training</li>
+            </ul>
+          </div>
+         <button class="course-btn view-details-btn">View More <i class="fas fa-chevron-down"></i></button>
+        </div>
+      </div>
+
+      <!-- Course 2 -->
+      <div class="course-card" data-category="diploma">
+        <div class="course-badge">Diploma</div>
+        <div class="course-image" style="background-image: url('https://i.ibb.co/8XqJ5zT/ayurveda-bg.jpg')"></div>
+        <div class="course-content">
+          <h3>Diploma in Panchakarma Therapy</h3>
+          <div class="course-meta">
+            <span><i class="fas fa-clock"></i> 2 Years</span>
+            <span><i class="fas fa-certificate"></i> Diploma</span>
+          </div>
+          <p>Specialized training in detoxification and rejuvenation therapies.</p>
+          <div class="course-details">
+            <h4>Curriculum Includes:</h4>
+            <ul>
+              <li>Five purification methods</li>
+              <li>Practical therapy training</li>
+              <li>Case studies</li>
+            </ul>
+          </div>
+          <button class="course-btn view-details-btn">View More <i class="fas fa-chevron-down"></i></button>
+        </div>
+      </div>
+    <!-- Course 2 -->
+      <div class="course-card" data-category="certificate">
+        <div class="course-badge">course</div>
+        <div class="course-image" style="background-image: url('https://i.ibb.co/8XqJ5zT/ayurveda-bg.jpg')"></div>
+        <div class="course-content">
+          <h3>Diploma in Panchakarma Therapy</h3>
+          <div class="course-meta">
+            <span><i class="fas fa-clock"></i> 2 Years</span>
+            <span><i class="fas fa-certificate"></i> Diploma</span>
+          </div>
+          <p>Specialized training in detoxification and rejuvenation therapies.</p>
+          <div class="course-details">
+            <h4>Curriculum Includes:</h4>
+            <ul>
+              <li>Five purification methods</li>
+              <li>Practical therapy training</li>
+              <li>Case studies</li>
+            </ul>
+          </div>
+         <button class="course-btn view-details-btn">View More <i class="fas fa-chevron-down"></i></button>
+        </div>
+      </div>
+      <!-- Add more course cards following the same pattern -->
+    </div>
+  </section>
+</div>
+
+
+
+
+
+  <!--sertificate info-->
+
+<section class="certifications-section">
+  <div class="section-header">
+    <h2>Our Certification</h2>
+    <p class="click-instruction">Click the certificate to view</p>
+  </div>
+
+  <div class="certification-container">
+    <div class="certification-item">
+      <div class="cert-thumbnail">
+        <img src="images/fe459a08-5782-47cf-9fb7-a8cbcc660963.jpeg" alt="BAMS Certification" class="cert-thumb">
+      </div>
+      <div class="cert-info">
+        <h3>Bachelor of Ayurvedic Medicine (BAMS)</h3>
+        <p>5.5 year program fully accredited by CCIM and recognized by the Sri Lanka Ayurvedic Medical Council</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Certificate Modal -->
+  <div id="certModal" class="cert-modal">
+    <span class="close-cert">&times;</span>
+    <img id="certificateImage" src="images/fe459a08-5782-47cf-9fb7-a8cbcc660963.jpeg" alt="BAMS Certificate">
+  </div>
+
+  <div class="mission-box">
+    <h3>Our Accreditation</h3>
+    <p>This certification meets the highest standards of Ayurvedic education and is recognized internationally.</p>
+  </div>
+</section>
+
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <!-- Footer content same as your original code -->
+       <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-about">
+            <div class="footer-logo">
+              <!--
+              <img src="images/logo-white.png" alt="Malewana Logo">  -->
+              <h3>Malewana Ayurvedic College</h3>
+            </div>
+            <p class="footer-about-text">Preserving the ancient healing traditions of Sri Lanka while educating the next generation of Ayurvedic practitioners since 1920.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          
+          <div class="footer-col footer-links">
+            <h4 class="footer-title">Quick Links</h4>
+            <ul>
+              <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="aboutus.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+              <li><a href="courses.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+              <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+              <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-col footer-contact">
+            <h4 class="footer-title">Contact Us</h4>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <p>No. 123, Malewana Road, Kegalle, Sri Lanka</p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <p><a href="tel:+94112223344">+94 11 222 3344</a></p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <p><a href="mailto:info@malewanacollege.lk">info@malewanacollege.lk</a></p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <p>Mon-Sat: 8:00 AM - 6:00 PM<br>Sun: 9:00 AM - 1:00 PM</p>
+            </div>
+          </div>
+
+           <div class="footer-col footer-newsletter">
+  <h4 class="footer-title">Send a Mail</h4>
+  <p>Subscribe to receive updates on courses, workshops, and Ayurvedic insights.</p>
+  <!-- Direct email button -->
+  <a href="mailto:info@malewanacollege.lk?subject=Newsletter%20Subscription" class="btn btn-primary">
+    Send
+  </a>
+</div>
+     
+     
+
+
+
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-content">
+          <p>&copy; 2025 Malewana Ayurvedic College. All Rights Reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- <script src="main.js"></script> -->
+  <script src="courses.js"></script>
+   <script src="script.js"></script>
+  
+  <script>
+    // Initialize AOS animation library
+    AOS.init({
+      duration: 800,
+      easing: 'ease-in-out',
+      once: true
+    });
+    
+    // // Language switch logic
+    // function changeLanguage(lang) {
+    //   const currentPath = window.location.pathname;
+    //   const fileName = currentPath.split("/").pop();
+    //   const baseName = fileName.replace("-si", "").replace(".html", "");
+      
+    //   const newPage = lang === "si" 
+    //     ? `${baseName}-si.html`
+    //     : `${baseName}.html`;
+      
+    //   window.location.href = newPage;
+    // }
+
+    // // Set selected language option
+    // document.addEventListener("DOMContentLoaded", function() {
+    //   const langSelects = document.querySelectorAll(".lang-select");
+    //   const isSinhala = window.location.pathname.includes("-si");
+      
+    //   langSelects.forEach(select => {
+    //     select.value = isSinhala ? "si" : "en";
+    //   });
+    // });
+  </script>
+<script>
+        // Disable right-click
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+            alert('Right-click is disabled to protect our content.');
+        });
+
+        // Disable text selection
+        document.addEventListener('selectstart', function(e) {
+            e.preventDefault();
+        });
+
+        // Disable copy-paste shortcuts
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey && (e.key === 'c' || e.key === 'v' || e.key === 'u')) {
+                e.preventDefault();
+                alert('Copying, pasting, or viewing source is disabled.');
+            }
+        });
+    </script>
+
+</body>
+</html>

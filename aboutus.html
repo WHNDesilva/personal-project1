@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - Malewana Ayurvedic College</title>
+  <meta name="description" content="Learn about Malewana Ayurvedic College's history, mission, and dedicated team of Ayurvedic professionals.">
+  <!-- Global Styles -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Page-specific styles -->
+  <link rel="stylesheet" href="aboutus.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Animate on Scroll -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+
+
+
+<style>
+        body {
+            user-select: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+        }
+    </style>
+
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-icon">
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+<!-- HEADER -->
+<header class="sticky-header">
+  <div class="header-container">
+    <div class="logo">
+      <div class="logo-text">
+        <h1>Malewana</h1>
+        <p>Ayurvedic College</p>
+      </div>
+    </div>
+
+    <button class="menu-btn" aria-label="Toggle navigation menu" onclick="toggleSidebar()">
+      <span class="menu-line"></span>
+      <span class="menu-line"></span>
+      <span class="menu-line"></span>
+    </button>
+
+    <nav class="main-nav">
+      <a href="index.html" data-page="index" class="nav-link"><span>Home</span></a>
+      <a href="aboutus.html" data-page="aboutus" class="nav-link"><span>About Us</span></a>
+      <a href="services.html" data-page="services" class="nav-link"><span>Services</span></a>
+      <a href="courses.html" data-page="courses" class="nav-link"><span>Courses</span></a>
+      <a href="contact.html" data-page="contact" class="nav-link"><span>Contact</span></a>
+      <a href="gallery.html" data-page="gallery" class="nav-link"><span>Gallery</span></a>
+      <div class="lang-switcher">
+        <select class="lang-select" onchange="changeLanguage(this.value)" aria-label="Language selector">
+          <option value="en">EN</option>
+          <option value="si">සිං</option>
+        </select>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <button class="close-btn" aria-label="Close sidebar" onclick="toggleSidebar()">
+      <i class="fas fa-times"></i>
+    </button>
+  </div>
+  <div class="sidebar-nav">
+    <a href="index.html" data-page="index" class="sidebar-link"><i class="fas fa-home"></i> <span>Home</span></a>
+    <a href="aboutus.html" data-page="aboutus" class="sidebar-link"><i class="fas fa-info-circle"></i> <span>About Us</span></a>
+    <a href="services.html" data-page="services" class="sidebar-link"><i class="fas fa-spa"></i> <span>Services</span></a>
+    <a href="courses.html" data-page="courses" class="sidebar-link"><i class="fas fa-graduation-cap"></i> <span>Courses</span></a>
+    <a href="contact.html" data-page="contact" class="sidebar-link"><i class="fas fa-envelope"></i> <span>Contact</span></a>
+    <a href="gallery.html" data-page="gallery" class="sidebar-link"><i class="fas fa-images"></i> <span>Gallery</span></a>
+    <div class="sidebar-lang">
+      <select class="lang-select" onchange="changeLanguage(this.value)" aria-label="Language selector">
+        <option value="en">EN</option>
+        <option value="si">සිං</option>
+      </select>
+    </div>
+  </div>
+  <div class="sidebar-footer">
+    <div class="sidebar-social">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+    <p>© 2025 Malewana Ayurvedic College</p>
+  </div>
+</div>
+
+  <!-- Main Content -->
+  <main class="about-us-page">
+    <!-- Hero Section
+    <section class="about-hero">
+      <div class="about-hero-overlay"></div>
+      <div class="container">
+        <div class="about-hero-content" data-aos="fade-up">
+          <h1>About Malewana Ayurvedic College</h1>
+          <p>Preserving ancient healing traditions since 1920</p>
+        </div>
+      </div>
+    </section> -->
+
+  
+<!-- Image Slider Section -->
+<section id="image-slider">
+  <div class="slider-container" role="region" aria-label="Image Slider">
+    <div class="slider">
+      <div class="slide active">
+        <img src="images/0b606a6f-f768-4a9f-a7e7-f6bb41ecbbe2.jpeg" alt="Our Journey Begins">
+        <div class="slide-content">
+          <h2>Our Journey Begins</h2>
+          <p>Explore our rich history and founding principles.</p>
+          <a href="#about2" class="slide-link">Learn More</a>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="images/1ea7c5bf-5d40-45a9-aa31-6f7dcef608a1.jpeg" alt="Where We Stand Today">
+        <div class="slide-content">
+          <h2>Where We Stand Today</h2>
+          <p>Learn about our current programs and achievements.</p>
+          <a href="#currentstatus" class="slide-link">Learn More</a>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="images/60808165-f11a-4da4-83b6-fe8313df2b24.jpeg" alt="Our Team">
+        <div class="slide-content">
+          <h2>Our Team</h2>
+          <p>Meet our dedicated staff and faculty members.</p>
+          <a href="#staff" class="slide-link">Learn More</a>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="images/6e6146c4-f2d9-457b-894c-5bf7812dbb2c.jpeg" alt="Our Graduates">
+        <div class="slide-content">
+          <h2>Our Graduates</h2>
+          <p>See the success stories of our alumni.</p>
+          <a href="#graduates" class="slide-link">Learn More</a>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="images/f6e2d0d9-c34d-4b12-9daa-6af50be5194b.jpeg" alt="Courses We Offer">
+        <div class="slide-content">
+          <h2>Courses We Offer</h2>
+          <p>Explore our comprehensive Ayurvedic education programs.</p>
+          <a href="courses.html" class="slide-link">Learn More</a>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="images/Gentle rain falling in a lush green forest.jpeg" alt="Services & Products">
+        <div class="slide-content">
+          <h2>Services & Products</h2>
+          <p>Discover our comprehensive Ayurvedic services and herbal products.</p>
+          <a href="services.html" class="slide-link">Learn More</a>
+        </div>
+      </div>
+    </div>
+    <div class="slider-buttons">
+      <button class="prev" aria-label="Previous slide"><i class="fa-solid fa-arrow-left"></i></button>
+      <button class="next" aria-label="Next slide"><i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+    <div class="slider-dots"></div>
+  </div>
+</section>
+
+    <!-- History Section -->
+    <section class="aboutsection2">
+      <section id="about2">
+        <div class="section-header">
+          <span class="section-subtitle">Our Heritage</span>
+          <h2 class="section-title">Our History</h2>
+          <div class="divider">
+            <span class="divider-line"></span>
+            <span class="divider-icon"><i class="fas fa-history"></i></span>
+            <span class="divider-line"></span>
+          </div>
+          <p>Discover the rich history of Malewana Ayurvedic College and our journey through time</p>
+        </div>
+
+        <div class="about2-container">
+          <div class="about2-item">
+            <img src="images/0b606a6f-f768-4a9f-a7e7-f6bb41ecbbe2.jpeg" alt="Our Roots">
+            <div class="text">
+              <h3>Our Roots</h3>
+              <p>Founded in 1920, Malewana Ayurvedic College began as a small herbal retreat dedicated to preserving Sri Lanka's ancient healing traditions. Our founder, Vaidya Bandara, established this institution with a vision to keep Ayurvedic knowledge alive for future generations.</p>
+              <p>For over a century, we have remained committed to the authentic practice and teaching of Ayurveda, blending traditional wisdom with modern understanding of holistic health.</p>
+            </div>
+          </div>
+
+          <div class="about2-item reverse">
+            <img src="images/1ea7c5bf-5d40-45a9-aa31-6f7dcef608a1.jpeg" alt="Historical Milestones">
+            <div class="text">
+              <h3>Historical Milestones</h3>
+              <p>Throughout our history, Malewana has achieved significant milestones that have shaped Ayurvedic education in Sri Lanka:</p>
+              <ul>
+                <li>1955 - Recognized as an official Ayurvedic education institution</li>
+                <li>1982 - Established our research division for herbal formulations</li>
+                <li>2005 - Expanded campus facilities to accommodate growing student body</li>
+                <li>2020 - Celebrated 100 years of Ayurvedic education and service</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about2-item">
+            <img src="images/60808165-f11a-4da4-83b6-fe8313df2b24.jpeg" alt="Achievements">
+            <div class="text">
+              <h3 id="currentstatus">Achievements</h3>
+              <p>Malewana Ayurvedic College takes pride in our numerous accomplishments:</p>
+              <ul>
+                <li>Produced over 1,000 certified Ayurvedic practitioners</li>
+                <li>Developed 20+ proprietary herbal formulations</li>
+                <li>Received Presidential Award for Excellence in Ayurvedic Education (2015)</li>
+                <li>Recognized as a Center of Excellence by the Ministry of Indigenous Medicine</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about2-item reverse">
+            <img src="images/6e6146c4-f2d9-457b-894c-5bf7812dbb2c.jpeg" alt="Modern Era">
+            <div class="text">
+              <h3 id="graduates">Modern Era</h3>
+              <p>Today, Malewana Ayurvedic College stands as a beacon of traditional healing knowledge while embracing modern educational methodologies. Our campus features state-of-the-art facilities including:</p>
+              <ul>
+                <li>Modern herbal pharmacy and preparation center</li>
+                <li>Research laboratory for Ayurvedic studies</li>
+                <li>Panchakarma treatment facilities</li>
+                <li>Digital classroom technology</li>
+                <li>Extensive medicinal herb garden</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- Temples Section -->
+    <section id="about3">
+      <div class="temsection-block">
+      <div class="section-header">
+        <span class="section-subtitle">Sacred Spaces</span>
+        <h2 class="section-title">Our Temples</h2>
+        <div class="divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon"><i class="fas fa-dharmachakra"></i></span>
+          <span class="divider-line"></span>
+        </div>
+        <p>Spiritual centers that nourish our community and practice</p>
+      </div>
+</div>
+      <div class="temple-section">
+        <!-- Temple 1 -->
+        <div class="temple-block">
+          <div class="temple-images">
+            <img src="images/0b606a6f-f768-4a9f-a7e7-f6bb41ecbbe2.jpeg" alt="Dharmashala Temple">
+            <img src="images/1ea7c5bf-5d40-45a9-aa31-6f7dcef608a1.jpeg" alt="Dharmashala Temple Interior">
+            <img src="images/60808165-f11a-4da4-83b6-fe8313df2b24.jpeg" alt="Dharmashala Temple Ceremony">
+          </div>
+          <div class="temple-text">
+            <h3>Dharmashala Meditation Temple</h3>
+            <p>Our primary meditation space where students and practitioners gather for daily mindfulness practice. This temple embodies the spiritual foundation of Ayurveda, providing a serene environment for contemplation and inner healing.</p>
+            <p>Built in 1950, the Dharmashala features traditional Sri Lankan architecture and can accommodate up to 100 practitioners for group meditation sessions.</p>
+          </div>
+        </div>
+
+        <!-- Temple 2 -->
+        <div class="temple-block">
+          <div class="temple-images">
+            <img src="images/0b606a6f-f768-4a9f-a7e7-f6bb41ecbbe2.jpeg" alt="Herbal Sanctuary">
+            <img src="images/1ea7c5bf-5d40-45a9-aa31-6f7dcef608a1.jpeg" alt="Herbal Sanctuary Garden">
+            <img src="images/60808165-f11a-4da4-83b6-fe8313df2b24.jpeg" alt="Herbal Sanctuary Ritual">
+          </div>
+          <div class="temple-text">
+            <h3>Herbal Sanctuary Temple</h3>
+            <p>Dedicated to Dhanvantari, the divine physician of Ayurveda, this temple serves as both a spiritual center and educational space for understanding the sacred relationship between plants and healing.</p>
+            <p>The surrounding gardens contain over 200 medicinal plants used in both practice and teaching, with regular rituals honoring the healing properties of nature.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="temple-overall">
+        <p>These temples are central to our educational philosophy, recognizing that true healing encompasses body, mind, and spirit. They serve as constant reminders that Ayurveda is not merely a medical system but a way of life deeply connected to spiritual awareness and reverence for nature.</p>
+      </div>
+    </section>
+
+   <!-- Staff Section -->
+<section id="staff">
+  <div class="staff-header">
+    <span class="section-subtitle">Our Experts</span>
+    <h2>Dedicated Staff</h2>
+    <div class="divider">
+      <span class="divider-line"></span>
+      <span class="divider-icon"><i class="fas fa-users"></i></span>
+      <span class="divider-line"></span>
+    </div>
+    <p>Meet the experienced professionals who make Malewana Ayurvedic College a center of excellence</p>
+  </div>
+
+  <div class="staff-tabs">
+    <button class="tab-btn active" data-tab="medical">Medical Staff</button>
+    <button class="tab-btn" data-tab="academic">Academic Staff</button>
+  </div>
+
+  <!-- Medical Staff Section -->
+  <div class="staff-section medical-staff active">
+    <div class="staff-grid">
+      <!-- Staff Member 1 -->
+      <div class="staff-card">
+        <div class="staff-img">
+          <img src="images/0b606a6f-f768-4a9f-a7e7-f6bb41ecbbe2.jpeg" alt="Prof. Ranjith Bandara">
+        </div>
+        <div class="staff-info">
+          <h3>Prof. Ranjith Bandara</h3>
+          <p class="position">Dean of Academic Affairs</p>
+          <p class="qualification">PhD (Ayurveda), MSc (Herbal Medicine)</p>
+          <div class="staff-details" id="medical-1">
+            <p>With 25 years of teaching experience, Prof. Bandara has shaped the curriculum of Ayurvedic education in Sri Lanka and authored several textbooks.</p>
+            <ul>
+              <li>PhD from Gujarat Ayurved University</li>
+              <li>Visiting Professor to 5 countries</li>
+              <li>Recipient of Presidential Award for Academic Excellence</li>
+            </ul>
+          </div>
+          <button class="read-more">Read More</button>
+        </div>
+      </div>
+
+      <!-- Staff Member 2 -->
+      <div class="staff-card">
+        <div class="staff-img">
+          <img src="images/0b606a6f-f768-4a9f-a7e7-f6bb41ecbbe2.jpeg" alt="Dr. Chamari Jayawardena">
+        </div>
+        <div class="staff-info">
+          <h3>Dr. Chamari Jayawardena</h3>
+          <p class="position">Head of Ayurvedic Studies</p>
+          <p class="qualification">PhD (Ayurveda), BAMS</p>
+          <div class="staff-details">
+            <p>Dr. Jayawardena specializes in Ayurvedic pharmacology and has developed innovative teaching methods that have been adopted nationally.</p>
+            <ul>
+              <li>Graduated with First Class Honors</li>
+              <li>Research focus on Dravyaguna</li>
+              <li>Member of Curriculum Development Committee</li>
+            </ul>
+          </div>
+          <button class="read-more">Read More</button>
+        </div>
+      </div>
+      <!-- Add more medical staff cards as needed -->
+    </div>
+  </div>
+
+  <!-- Academic Staff Section -->
+  <div class="staff-section academic-staff">
+    <div class="staff-grid">
+      <!-- Staff Member 1 -->
+      <div class="staff-card">
+        <div class="staff-img">
+          <img src="images/0b606a6f-f768-4a9f-a7e7-f6bb41ecbbe2.jpeg" alt="Prof. Ranjith Silva">
+        </div>
+        <div class="staff-info">
+          <h3>Prof. Ranjith Silva</h3>
+          <p class="position">Dean of Academic Affairs</p>
+          <p class="qualification">PhD (Ayurveda), MSc (Herbal Medicine)</p>
+          <div class="staff-details">
+            <p>With 25 years of teaching experience, Prof. Silva has shaped the curriculum of Ayurvedic education in Sri Lanka and authored several textbooks.</p>
+            <ul>
+              <li>PhD from Gujarat Ayurved University</li>
+              <li>Visiting Professor to 5 countries</li>
+              <li>Recipient of Presidential Award for Academic Excellence</li>
+            </ul>
+          </div>
+          <button class="read-more">Read More</button>
+        </div>
+      </div>
+
+      <!-- Staff Member 2 -->
+      <div class="staff-card">
+        <div class="staff-img">
+          <img src="images/0b606a6f-f768-4a9f-a7e7-f6bb41ecbbe2.jpeg" alt="Dr. Chamari Jayawardena">
+        </div>
+        <div class="staff-info">
+          <h3>Dr. Chamari Jayawardena</h3>
+          <p class="position">Head of Ayurvedic Studies</p>
+          <p class="qualification">PhD (Ayurveda), BAMS</p>
+          <div class="staff-details">
+            <p>Dr. Jayawardena specializes in Ayurvedic pharmacology and has developed innovative teaching methods that have been adopted nationally.</p>
+            <ul>
+              <li>Graduated with First Class Honors</li>
+              <li>Research focus on Dravyaguna</li>
+              <li>Member of Curriculum Development Committee</li>
+            </ul>
+          </div>
+          <button class="read-more">Read More</button>
+        </div>
+      </div>
+
+       <!-- Staff Member 3 -->
+      <div class="staff-card">
+        <div class="staff-img">
+          <img src="images/0b606a6f-f768-4a9f-a7e7-f6bb41ecbbe2.jpeg" alt="Dr. Chamari Jayawardena">
+        </div>
+        <div class="staff-info">
+          <h3>Dr. chathuri Jayawardena</h3>
+          <p class="position">Head of Ayurvedic Studies</p>
+          <p class="qualification">PhD (Ayurveda), BAMS</p>
+          <div class="staff-details">
+            <p>Dr. Jayawardena specializes in Ayurvedic pharmacology and has developed innovative teaching methods that have been adopted nationally.</p>
+            <ul>
+              <li>Graduated with First Class Honors</li>
+              <li>Research focus on Dravyaguna</li>
+              <li>Member of Curriculum Development Committee</li>
+            </ul>
+          </div>
+          <button class="read-more">Read More</button>
+        </div>
+      </div>
+      <!-- Add more academic staff cards as needed -->
+    </div>
+  </div>
+</section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <!-- Footer content same as your original code -->
+       <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-about">
+            <div class="footer-logo">
+              <!--
+              <img src="images/logo-white.png" alt="Malewana Logo">  -->
+              <h3>Malewana Ayurvedic College</h3>
+            </div>
+            <p class="footer-about-text">Preserving the ancient healing traditions of Sri Lanka while educating the next generation of Ayurvedic practitioners since 1920.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          
+          <div class="footer-col footer-links">
+            <h4 class="footer-title">Quick Links</h4>
+            <ul>
+              <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="aboutus.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+              <li><a href="courses.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+              <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+              <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-col footer-contact">
+            <h4 class="footer-title">Contact Us</h4>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <p>No. 123, Malewana Road, Kegalle, Sri Lanka</p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <p><a href="tel:+94112223344">+94 11 222 3344</a></p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <p><a href="mailto:info@malewanacollege.lk">info@malewanacollege.lk</a></p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <p>Mon-Sat: 8:00 AM - 6:00 PM<br>Sun: 9:00 AM - 1:00 PM</p>
+            </div>
+          </div>
+
+           <div class="footer-col footer-newsletter">
+  <h4 class="footer-title">Send a Mail</h4>
+  <p>Subscribe to receive updates on courses, workshops, and Ayurvedic insights.</p>
+  <!-- Direct email button -->
+  <a href="mailto:info@malewanacollege.lk?subject=Newsletter%20Subscription" class="btn btn-primary">
+    Send
+  </a>
+</div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-content">
+          <p>&copy; 2025 Malewana Ayurvedic College. All Rights Reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- <script src="main.js"></script> -->
+  <script src="aboutus.js"></script>
+   <!-- <script src="script.js"></script> -->
+  
+  <script>
+    // Initialize AOS animation library
+    AOS.init({
+      duration: 800,
+      easing: 'ease-in-out',
+      once: true
+    });
+    
+
+  </script>
+
+<script>
+        // Disable right-click
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+            alert('Right-click is disabled to protect our content.');
+        });
+
+        // Disable text selection
+        document.addEventListener('selectstart', function(e) {
+            e.preventDefault();
+        });
+
+        // Disable copy-paste shortcuts
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey && (e.key === 'c' || e.key === 'v' || e.key === 'u')) {
+                e.preventDefault();
+                alert('Copying, pasting, or viewing source is disabled.');
+            }
+        });
+    </script>
+
+</body>
+</html>

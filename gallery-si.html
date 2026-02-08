@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - Malewana Ayurvedic College</title>
+  <meta name="description" content="Learn about Malewana Ayurvedic College's history, mission, and dedicated team of Ayurvedic professionals.">
+  <!-- Global Styles -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Page-specific styles -->
+  <!-- <link rel="stylesheet" href="aboutus.css"> -->
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Animate on Scroll -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    /* Gallery Page Specific Styles */
+    .gallery-section {
+      padding: 140px 30px 70px; /* Added top padding for spacing below header */
+      background: linear-gradient(rgba(249, 245, 240, 0.95), rgba(249, 245, 240, 0.95)), url('images/fe459a08-5782-47cf-9fb7-a8cbcc660963.jpeg') center/cover no-repeat;
+      background-attachment: fixed;
+      width: 100%;
+      max-width: none;
+      margin: 0 auto;
+      min-height: 100vh; /* Ensure full height for better UX */
+    }
+    
+    .gallery-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    
+    .gallery-header h2 {
+      font-size: 3rem;
+      color: #2f553c;
+      margin-bottom: 15px;
+    }
+    
+    .gallery-header p {
+      font-size: 1.2em;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .gallery-item {
+      position: relative;
+      overflow: hidden;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .gallery-image {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(0, 0, 0, 0.7);
+      color: white;
+      padding: 10px;
+      text-align: center;
+      font-size: 1em;
+      transform: translateY(100%);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover .gallery-caption {
+      transform: translateY(0);
+    }
+
+    .gallery-separator {
+      grid-column: 1 / -1;
+      height: 2px;
+      background: #ccc;
+      margin: 20px 0;
+    }
+
+
+
+
+
+        body {
+            user-select: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+        }
+    
+
+  </style>
+
+   <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- <script src="main.js"></script> -->
+  
+  
+  <script>
+    // Initialize AOS animation library
+    AOS.init({
+      duration: 800,
+      easing: 'ease-in-out',
+      once: true
+    });
+    </script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  console.log('Page initialized');
+
+  // ---------- LANGUAGE PERSISTENCE ----------
+  const initLanguage = () => {
+    const langSelects = document.querySelectorAll('.lang-select');
+    const defaultLang = localStorage.getItem('language') || 'en';
+
+    // Set the language selector value
+    langSelects.forEach(select => {
+      select.value = defaultLang;
+      select.addEventListener('change', (e) => {
+        const newLang = e.target.value;
+        localStorage.setItem('language', newLang);
+        updateNavLinks(newLang);
+        changeLanguage(newLang);
+      });
+    });
+
+    updateNavLinks(defaultLang);
+  };
+
+  const updateNavLinks = (lang) => {
+    const navLinks = document.querySelectorAll('.nav-link, .sidebar-link');
+    const currentPath = window.location.pathname;
+    const fileName = currentPath.split('/').pop();
+    const currentBaseName = fileName.replace('-si', '').replace('.html', '');
+
+    navLinks.forEach(link => {
+      const page = link.dataset.page;
+      if (page) {
+        // Update href based on language
+        link.href = lang === 'si' ? `${page}-si.html` : `${page}.html`;
+
+        // Remove existing active class
+        link.classList.remove('active');
+        link.removeAttribute('aria-current');
+
+        // Add active class and aria-current if the link matches the current page
+        if (page === currentBaseName) {
+          link.classList.add('active');
+          link.setAttribute('aria-current', 'page');
+        }
+      }
+    });
+  };
+
+  window.changeLanguage = function(lang) {
+    localStorage.setItem('language', lang);
+    const currentPath = window.location.pathname;
+    const fileName = currentPath.split('/').pop();
+    const baseName = fileName.replace('-si', '').replace('.html', '');
+    const newPage = lang === 'si' ? `${baseName}-si.html` : `${baseName}.html`;
+    window.location.href = newPage;
+  };
+
+  // Initialize language
+  initLanguage();
+
+  // ---------- PRELOADER ----------
+  const preloader = document.querySelector('.preloader');
+  if (preloader) {
+    window.addEventListener('load', () => {
+      preloader.classList.add('fade-out');
+      setTimeout(() => preloader.style.display = 'none', 500);
+    });
+  }
+
+  // ---------- STICKY HEADER ----------
+  const header = document.querySelector('.sticky-header');
+  if (header) {
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 100);
+    });
+  }
+
+  // ---------- MOBILE MENU / SIDEBAR ----------
+  const menuBtn = document.querySelector('.menu-btn');
+  const sidebar = document.querySelector('.sidebar');
+
+  window.toggleSidebar = function() {
+    sidebar.classList.toggle('open');
+    menuBtn.classList.toggle('open');
+    document.body.classList.toggle('no-scroll');
+  };
+
+  document.querySelectorAll('.sidebar-link').forEach(link => {
+    link.addEventListener('click', () => {
+      sidebar.classList.remove('open');
+      menuBtn.classList.remove('open');
+      document.body.classList.remove('no-scroll');
+    });
+  });
+
+  document.addEventListener('click', e => {
+    if (!sidebar.contains(e.target) && !menuBtn.contains(e.target)) {
+      sidebar.classList.remove('open');
+      menuBtn.classList.remove('open');
+      document.body.classList.remove('no-scroll');
+    }
+  });
+
+  // ---------- BACK TO TOP BUTTON ----------
+  const backToTop = document.querySelector('.back-to-top');
+  if (backToTop) {
+    window.addEventListener('scroll', () => {
+      backToTop.classList.toggle('visible', window.scrollY > 300);
+    });
+    backToTop.addEventListener('click', e => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  // ---------- SMOOTH SCROLL FOR ANCHORS ----------
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', e => {
+      const targetId = anchor.getAttribute('href');
+      if (targetId === '#') return;
+
+      const target = document.querySelector(targetId);
+      if (target) {
+        e.preventDefault();
+        const headerHeight = document.querySelector('.sticky-header')?.offsetHeight || 80;
+        const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - headerHeight;
+        window.scrollTo({
+          top: targetPosition,
+          behavior: 'smooth'
+        });
+      }
+    });
+  });
+});
+
+</script>
+</head>
+<body>
+
+  <!-- HEADER -->
+<!-- Preloader -->
+  <div class="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-icon">
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+
+  
+<!-- HEADER -->
+<header class="sticky-header">
+  <div class="header-container">
+    <div class="logo">
+      <div class="logo-text">
+        <h1>මලේවාන </h1>
+          <p>ආයුර්වේද විද්‍යාලය</p>
+      </div>
+    </div>
+
+    <button class="menu-btn" aria-label="Toggle navigation menu" onclick="toggleSidebar()">
+      <span class="menu-line"></span>
+      <span class="menu-line"></span>
+      <span class="menu-line"></span>
+    </button>
+
+    <nav class="main-nav">
+      <a href="index-si.html" data-page="index" class="nav-link active"><span>මුල් පිටුව</span></a>
+        <a href="aboutus-si.html" data-page="aboutus" class="nav-link"><span>අපි ගැන</span></a>
+        <a href="services-si.html" data-page="services" class="nav-link"><span>සේවාවන්</span></a>
+        <a href="courses-si.html" data-page="courses" class="nav-link"><span>පාචමාලා</span></a>
+        <a href="contact-si.html" data-page="contact" class="nav-link"><span>සම්බන්ධ වන්න</span></a>
+        <a href="gallery-si.html" data-page="gallery" class="nav-link"><span>ගැලරිය</span></a>
+        <div class="lang-switcher">
+        <select class="lang-select" onchange="changeLanguage(this.value)" aria-label="Language selector">
+          <option value="en">EN</option>
+          <option value="si">සිං</option>
+        </select>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <button class="close-btn" aria-label="Close sidebar" onclick="toggleSidebar()">
+      <i class="fas fa-times"></i>
+    </button>
+  </div>
+  <div class="sidebar-nav">
+    <a href="index-si.html" data-page="index" class="nav-link active"><span>මුල් පිටුව</span></a>
+        <a href="aboutus-si.html" data-page="aboutus" class="nav-link"><span>අපි ගැන</span></a>
+        <a href="services-si.html" data-page="services" class="nav-link"><span>සේවාවන්</span></a>
+        <a href="courses-si.html" data-page="courses" class="nav-link"><span>පාචමාලා</span></a>
+        <a href="contact-si.html" data-page="contact" class="nav-link"><span>සම්බන්ධ වන්න</span></a>
+        <a href="gallery-si.html" data-page="gallery" class="nav-link"><span>ගැලරිය</span></a>
+      <div class="sidebar-lang">
+      <select class="lang-select" onchange="changeLanguage(this.value)" aria-label="Language selector">
+        <option value="en">EN</option>
+        <option value="si">සිං</option>
+      </select>
+    </div>
+  </div>
+  <div class="sidebar-footer">
+    <div class="sidebar-social">
+      <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+    <p>© 2025 Malewana Ayurvedic College</p>
+  </div>
+</div>
+
+
+<!-- GALLERY SECTION -->
+  <section class="gallery-section" id="gallery">
+    <div class="gallery-header">
+      <h2>Our Gallery</h2>
+      <p>Explore moments from Malewana Ayurvedic College</p>
+    </div>
+    
+    <div class="gallery-grid">
+      <!-- Campus Photos -->
+      <div class="gallery-item" data-category="campus">
+        <img src="images/0b606a6f-f768-4a9f-a7e7-f6bb41ecbbe2.jpeg" alt="College main building" class="gallery-image">
+        <div class="gallery-caption">Main College Building</div>
+      </div>
+      
+      <div class="gallery-item" data-category="campus">
+        <img src="images/1ea7c5bf-5d40-45a9-aa31-6f7dcef608a1.jpeg" alt="Library" class="gallery-image">
+        <div class="gallery-caption">Ayurvedic Library</div>
+      </div>
+      
+      <div class="gallery-item" data-category="campus">
+        <img src="images/campus3.jpg" alt="Treatment center" class="gallery-image">
+        <div class="gallery-caption">College Treatment Center</div>
+      </div>
+      
+      <!-- Separator for Campus -->
+      <div class="gallery-separator"></div>
+      
+      <!-- Events Photos -->
+      <div class="gallery-item" data-category="events">
+        <img src="images/60808165-f11a-4da4-83b6-fe8313df2b24.jpeg" alt="Annual conference" class="gallery-image">
+        <div class="gallery-caption">Annual Ayurveda Conference</div>
+      </div>
+      
+      <div class="gallery-item" data-category="events">
+        <img src="images/event2.jpg" alt="Graduation ceremony" class="gallery-image">
+        <div class="gallery-caption">Graduation Ceremony</div>
+      </div>
+      
+      <div class="gallery-item" data-category="events">
+        <img src="images/event3.jpg" alt="Cultural event" class="gallery-image">
+        <div class="gallery-caption">Traditional Cultural Event</div>
+      </div>
+      
+      <!-- Separator for Events -->
+      <div class="gallery-separator"></div>
+      
+      <!-- Student Life Photos -->
+      <div class="gallery-item" data-category="students">
+        <img src="images/student1.jpg" alt="Classroom session" class="gallery-image">
+        <div class="gallery-caption">Practical Training Session</div>
+      </div>
+      
+      <div class="gallery-item" data-category="students">
+        <img src="images/student2.jpg" alt="Herbal preparation" class="gallery-image">
+        <div class="gallery-caption">Herbal Medicine Preparation</div>
+      </div>
+      
+      <div class="gallery-item" data-category="students">
+        <img src="images/student3.jpg" alt="Field visit" class="gallery-image">
+        <div class="gallery-caption">Medicinal Plant Field Visit</div>
+      </div>
+      
+      <!-- Separator for Student Life -->
+      <div class="gallery-separator"></div>
+      
+      <!-- Herbal Garden Photos -->
+      <div class="gallery-item" data-category="herbs">
+        <img src="images/herb1.jpg" alt="Medicinal plants" class="gallery-image">
+        <div class="gallery-caption">Medicinal Plant Garden</div>
+      </div>
+      
+      <div class="gallery-item" data-category="herbs">
+        <img src="images/herb2.jpg" alt="Harvesting herbs" class="gallery-image">
+        <div class="gallery-caption">Harvesting Season</div>
+      </div>
+      
+      <div class="gallery-item" data-category="herbs">
+        <img src="images/herb3.jpg" alt="Rare herbs" class="gallery-image">
+        <div class="gallery-caption">Rare Medicinal Plants</div>
+      </div>
+    </div>
+  </section>
+  
+
+ 
+
+     <!-- FOOTER -->
+  <footer class="footer">
+    <!-- Footer content same as your original code -->
+       <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-about">
+            <div class="footer-logo">
+              <!--
+              <img src="images/logo-white.png" alt="Malewana Logo">  -->
+              <h3>Malewana Ayurvedic College</h3>
+            </div>
+            <p class="footer-about-text">Preserving the ancient healing traditions of Sri Lanka while educating the next generation of Ayurvedic practitioners since 1920.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          
+          <div class="footer-col footer-links">
+            <h4 class="footer-title">Quick Links</h4>
+            <ul>
+              <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="aboutus.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+              <li><a href="courses.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+              <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+              <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-col footer-contact">
+            <h4 class="footer-title">Contact Us</h4>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <p>No. 123, Malewana Road, Kegalle, Sri Lanka</p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <p><a href="tel:+94112223344">+94 11 222 3344</a></p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <p><a href="mailto:info@malewanacollege.lk">info@malewanacollege.lk</a></p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <p>Mon-Sat: 8:00 AM - 6:00 PM<br>Sun: 9:00 AM - 1:00 PM</p>
+            </div>
+          </div>
+
+           <div class="footer-col footer-newsletter">
+  <h4 class="footer-title">Send a Mail</h4>
+  <p>Subscribe to receive updates on courses, workshops, and Ayurvedic insights.</p>
+  <!-- Direct email button -->
+  <a href="mailto:info@malewanacollege.lk?subject=Newsletter%20Subscription" class="btn btn-primary">
+    Send
+  </a>
+</div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-content">
+          <p>&copy; 2025 Malewana Ayurvedic College. All Rights Reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+
+
+
+  <script>
+  // Language switch logic
+  function changeLanguage(lang) {
+    const currentPath = window.location.pathname;
+    const fileName = currentPath.split("/").pop(); // e.g., aboutus.html, index-si.html
+
+    const baseName = fileName.replace("-si", "").replace(".html", ""); // remove -si and .html
+
+    // Build the correct page name depending on the language selected
+    const newPage = lang === "si"
+      ? `${baseName}-si.html`
+      : `${baseName}.html`;
+
+    window.location.href = newPage;
+  }
+
+  // Automatically set selected option in dropdown
+  document.addEventListener("DOMContentLoaded", function () {
+    const langSelects = document.querySelectorAll(".lang-select");
+    const isSinhala = window.location.pathname.includes("-si");
+
+    langSelects.forEach(select => {
+      select.value = isSinhala ? "si" : "en";
+    });
+  });
+</script>
+
+
+<script>
+        // Disable right-click
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+            alert('Right-click is disabled to protect our content.');
+        });
+
+        // Disable text selection
+        document.addEventListener('selectstart', function(e) {
+            e.preventDefault();
+        });
+
+        // Disable copy-paste shortcuts
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey && (e.key === 'c' || e.key === 'v' || e.key === 'u')) {
+                e.preventDefault();
+                alert('Copying, pasting, or viewing source is disabled.');
+            }
+        });
+    </script>
+
+
+
+
+<!-- Floating Navigation Buttons
+<div class="floating-nav-buttons">
+  <button class="float-nav-btn float-prev">
+    <i class="fas fa-arrow-left"></i>
+  </button>
+  <button class="float-nav-btn float-next">
+    <i class="fas fa-arrow-right"></i>
+  </button>
+</div> -->
+
+
+
+
+
+
+<!-- <script>
+// Simple navigation sequence
+const pages = [
+  'index.html',
+  'aboutus.html',
+  'services.html',
+  'courses.html',
+  'contact.html',
+  'gallery.html'
+];
+
+document.querySelector('.float-prev').addEventListener('click', () => {
+  const current = window.location.pathname.split('/').pop();
+  const index = pages.indexOf(current);
+  const prevIndex = (index - 1 + pages.length) % pages.length;
+  window.location.href = pages[prevIndex];
+});
+
+document.querySelector('.float-next').addEventListener('click', () => {
+  const current = window.location.pathname.split('/').pop();
+  const index = pages.indexOf(current);
+  const nextIndex = (index + 1) % pages.length;
+  window.location.href = pages[nextIndex];
+});
+</script> -->
+
+
+</body>
+</html>

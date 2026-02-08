@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Malewana Ayurvedic College - Holistic Healing Education</title>
+  <meta name="description" content="Premier Ayurvedic education institution in Sri Lanka offering traditional healing courses, herbal medicine, and wellness services.">
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Animate on Scroll -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+
+
+<style>
+        body {
+            user-select: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+        }
+    </style>
+
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-icon">
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- HEADER -->
+  <header class="sticky-header">
+    <div class="header-container">
+      <div class="logo">
+       <div class="logo-text">
+          <h1>මාලේවන </h1>
+          <p>ආයුර්වේද විද්‍යාලය</p>
+        </div>
+      </div>
+
+      <button class="menu-btn" aria-label="Toggle navigation menu" onclick="toggleSidebar()">
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+
+   <nav class="main-nav">
+        <a href="index-si.html" data-page="index" class="nav-link active"><span>මුල් පිටුව</span></a>
+        <a href="aboutus-si.html" data-page="aboutus" class="nav-link"><span>අපි ගැන</span></a>
+        <a href="services-si.html" data-page="services" class="nav-link"><span>සේවාවන්</span></a>
+        <a href="courses-si.html" data-page="courses" class="nav-link"><span>පාඨමාලා</span></a>
+        <a href="contact-si.html" data-page="contact" class="nav-link"><span>සම්බන්ධ වන්න</span></a>
+        <a href="gallery-si.html" data-page="gallery" class="nav-link"><span>ගැලරිය</span></a>
+        <div class="lang-switcher">
+          <select class="lang-select" onchange="changeLanguage(this.value)" aria-label="Language selector">
+            <option value="en">EN</option>
+            <option value="si">සිං</option>
+          </select>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <button class="close-btn" aria-label="Close sidebar" onclick="toggleSidebar()">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+  <div class="sidebar-nav">
+       <a href="index-si.html" data-page="index" class="nav-link active"><span>මුල් පිටුව</span></a>
+        <a href="aboutus-si.html"  data-page="aboutus" class="nav-link"><span>අපි ගැන</span></a>
+        <a href="services-si.html" data-page="services" class="nav-link"><span>සේවාවන්</span></a>
+        <a href="courses-si.html" data-page="courses" class="nav-link"><span>පාඨමාලා</span></a>
+        <a href="contact-si.html" data-page="contact" class="nav-link"><span>සම්බන්ධ වන්න</span></a>
+        <a href="gallery-si.html" data-page="gallery" class="nav-link"><span>ගැලරිය</span></a>
+      <div class="sidebar-lang">
+        <select class="lang-select" onchange="changeLanguage(this.value)" aria-label="Language selector">
+          <option value="en">EN</option>
+          <option value="si">සිං</option>
+        </select>
+      </div>
+    </div>
+    <div class="sidebar-footer">
+      <div class="sidebar-social">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+      <p>© 2025 Malewana Ayurvedic College</p>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="hero-overlay"></div>
+  <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+    <h1 class="hero-title">පුරාණ දැනුම, නවීන සුවය</h1>
+    <p class="hero-subtitle">
+      මලේවාන ආයුර්වේද විද්‍යාලය – වසර 100කට අධික පුරාණ සුවකරණ දැනුම රැක ගනිමින්
+    </p>
+    <div class="hero-buttons">
+      <a href="courses.html" class="btn btn-primary">පාඨමාලා නරඹන්න</a>
+      <a href="contact.html" class="btn btn-secondary">අප හා සම්බන්ධ වන්න</a>
+    </div>
+  </div>
+  <a href="#about-summary" class="hero-scroll" aria-label="Scroll down">
+    <i class="fas fa-chevron-down"></i>
+  </a>
+</section>
+
+<!-- About Summary Section -->
+<section class="section about-summary" id="about-summary" data-aos="fade-up">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">අපගේ උරුමය</span>
+      <h2 class="section-title">මලේවාන ගැන</h2>
+      <div class="divider">
+        <span class="divider-line"></span>
+        <span class="divider-icon"><i class="fas fa-leaf"></i></span>
+        <span class="divider-line"></span>
+      </div>
+    </div>
+
+    <div class="about-content">
+      <p class="about-text">
+        1920 වසරේ ආරම්භ කරන ලද මලේවාන ආයුර්වේද විද්‍යාලය ශ්‍රී ලංකාවේ පාරම්පරික
+        සුවකරණයේ ප්‍රමුඛ ආයතනයකි. අප විසින් සියවස් ගණනාවක් පැරණි ආයුර්වේද
+        දැනුම නවීන ඉගැන්වීම් ක්‍රම සමඟ ඒකාබද්ධ කර
+        සම්පූර්ණ සුවය ලබා දිය හැකි නව පරපුරක් බිහිකරයි.
+      </p>
+
+      <div class="about-stats">
+        <div class="stat-item">
+          <div class="stat-number" data-count="33"></div>
+          <div class="stat-label">වසරක උරුමය</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="100"></div>
+          <div class="stat-label">පිළිගත් උපාධිධාරීන්</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-count="20"></div>
+          <div class="stat-label">හෙරබල් සූත්‍ර</div>
+        </div>
+      </div>
+
+      <a href="aboutus.html" class="btn btn-outline">
+        අපගේ කතාව සොයා බලන්න <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Roles & History Section -->
+<section class="section roles-history" id="about">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">අපගේ පදනම්</span>
+      <h2 class="section-title">භූමිකා හා ඉතිහාසය</h2>
+      <div class="divider">
+        <span class="divider-line"></span>
+        <span class="divider-icon"><i class="fas fa-history"></i></span>
+        <span class="divider-line"></span>
+      </div>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item" data-aos="fade-right">
+        <div class="timeline-content">
+          <div class="timeline-year">1920</div>
+          <div class="timeline-icon"><i class="fas fa-seedling"></i></div>
+          <h3 class="timeline-title">ආරම්භය</h3>
+          <p class="timeline-text">
+            වෛද්‍ය බණ්ඩාර මහතා විසින් කුඩා හෙරබල් සුවකරණ මධ්‍යස්ථානයක් ලෙස
+            පුරාණ ශ්‍රී ලාංකීය සුවකරණ ක්‍රම පදනම් කරගෙන ආරම්භ කරන ලදී.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-left">
+        <div class="timeline-content">
+          <div class="timeline-year">1955</div>
+          <div class="timeline-icon"><i class="fas fa-book"></i></div>
+          <h3 class="timeline-title">විධිමත් අධ්‍යාපනය</h3>
+          <p class="timeline-text">
+            ශ්‍රී ලංකා රජය විසින් පිළිගත් විධිමත් ආයුර්වේද පාඨමාලා
+            පිරිනැමීම ආරම්භ කරන ලදී.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-right">
+        <div class="timeline-content">
+          <div class="timeline-year">1982</div>
+          <div class="timeline-icon"><i class="fas fa-flask"></i></div>
+          <h3 class="timeline-title">ගවේෂණ මධ්‍යස්ථානය</h3>
+          <p class="timeline-text">
+            පාරම්පරික හෙරබල් සූත්‍ර අධ්‍යයනය හා ලේඛනගත කිරීම සඳහා
+            අපගේ ගවේෂණ අංශය ස්ථාපිත කරන ලදී.
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-item" data-aos="fade-left">
+        <div class="timeline-content">
+          <div class="timeline-year">2020</div>
+          <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
+          <h3 class="timeline-title">නවීන කැම්පස්</h3>
+          <p class="timeline-text">
+            පාරම්පරික හා නවීන අධ්‍යාපන පරිසර එකට එක් කළ
+            නවීන පහසුකම් සහිත කැම්පස් එකක් ලෙස විස්තාරණය කරන ලදී.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Services Section -->
+  <section class="section services" id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">What We Offer</span>
+        <h2 class="section-title" id="services-heading">Current Offerings</h2>
+        <div class="divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon"><i class="fas fa-hand-holding-heart"></i></span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+      
+      <div class="services-grid">
+        <div class="service-card bg1" data-aos="zoom-in" data-aos-delay="100">
+          <div class="service-icon">
+            <i class="fas fa-graduation-cap"></i>
+          </div>
+          <h3 class="service-title">Educational Courses</h3>
+          <p class="service-text">Comprehensive programs from beginner to advanced levels in Ayurvedic medicine, Panchakarma, and herbal preparation.</p>
+          <div class="service-details" hidden>
+            <ul class="service-features">
+              <li><i class="fas fa-check-circle"></i> 6-month intensive diploma programs</li>
+              <li><i class="fas fa-check-circle"></i> Weekend workshops for professionals</li>
+              <li><i class="fas fa-check-circle"></i> Apprenticeship with master practitioners</li>
+              <li><i class="fas fa-check-circle"></i> Government-recognized certifications</li>
+            </ul>
+          </div>
+          <button class="toggle-btn" aria-expanded="false" aria-controls="service-details">
+            <!-- <span class="btn-text">Read more</span> -->
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <a href="courses.html" class="service-link">Explore Courses <i class="fas fa-arrow-right"></i></a>
+        </div>
+        
+        <div class="service-card bg2" data-aos="zoom-in" data-aos-delay="200">
+          <div class="service-icon">
+            <i class="fas fa-mortar-pestle"></i>
+          </div>
+          <h3 class="service-title">Medicine Services</h3>
+          <p class="service-text">Authentic Ayurvedic treatments and personalized herbal formulations prepared by our expert practitioners.</p>
+          <div class="service-details" hidden>
+            <ul class="service-features">
+              <li><i class="fas fa-check-circle"></i> Customized herbal medicines</li>
+              <li><i class="fas fa-check-circle"></i> Traditional Panchakarma therapies</li>
+              <li><i class="fas fa-check-circle"></i> Wellness consultations</li>
+              <li><i class="fas fa-check-circle"></i> Chronic condition management</li>
+            </ul>
+          </div>
+          <button class="toggle-btn" aria-expanded="false" aria-controls="service-details">
+            <!-- <span class="btn-text">Read more</span> -->
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <a href="services.html" class="service-link">View Services <i class="fas fa-arrow-right"></i></a>
+        </div>
+        
+        <div class="service-card bg3" data-aos="zoom-in" data-aos-delay="300">
+          <div class="service-icon">
+            <i class="fas fa-spa"></i>
+          </div>
+          <h3 class="service-title">Wellness Retreats</h3>
+          <p class="service-text">Immerse yourself in traditional healing with our residential Ayurvedic rejuvenation programs.</p>
+          <div class="service-details" hidden>
+            <ul class="service-features">
+              <li><i class="fas fa-check-circle"></i> 7-21 day detox programs</li>
+              <li><i class="fas fa-check-circle"></i> Yoga and meditation sessions</li>
+              <li><i class="fas fa-check-circle"></i> Organic Ayurvedic cuisine</li>
+              <li><i class="fas fa-check-circle"></i> Personalized daily routines</li>
+            </ul>
+          </div>
+          <button class="toggle-btn" aria-expanded="false" aria-controls="service-details">
+            <!-- <span class="btn-text">Read more</span> -->
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <a href="services.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Voices of Healing</span>
+        <h2 class="section-title">Student & Patient Testimonials</h2>
+        <div class="divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon"><i class="fas fa-quote-right"></i></span>
+          <span class="divider-line"></span>
+        </div>
+      </div>
+      
+      <div class="testimonial-slider">
+        <div class="testimonial-slide active">
+          <div class="testimonial-content">
+            <div class="testimonial-quote">
+              <i class="fas fa-quote-left"></i>
+              <p>Studying at Malewana transformed my understanding of holistic health. The depth of knowledge passed down through generations is unparalleled.</p>
+              <i class="fas fa-quote-right"></i>
+            </div>
+            <div class="testimonial-author">
+              <img src="images/testimonial1.jpg" alt="Dr. Anjali Perera" class="author-img">
+              <div class="author-info">
+                <h4>Dr. Anjali Perera</h4>
+                <p>Class of 2018, Ayurvedic Practitioner</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonial-slide">
+          <div class="testimonial-content">
+            <div class="testimonial-quote">
+              <i class="fas fa-quote-left"></i>
+              <p>After years of modern treatments for my arthritis, Malewana's herbal therapies gave me lasting relief. Their approach treats the root cause, not just symptoms.</p>
+              <i class="fas fa-quote-right"></i>
+            </div>
+            <div class="testimonial-author">
+              <img src="images/testimonial2.jpg" alt="Ranjith Silva" class="author-img">
+              <div class="author-info">
+                <h4>Ranjith Silva</h4>
+                <p>Patient since 2019</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="testimonial-slide">
+          <div class="testimonial-content">
+            <div class="testimonial-quote">
+              <i class="fas fa-quote-left"></i>
+              <p>The Panchakarma training I received at Malewana set the foundation for my successful wellness center in Colombo. The hands-on experience was invaluable.</p>
+              <i class="fas fa-quote-right"></i>
+            </div>
+            <div class="testimonial-author">
+              <img src="images/testimonial3.jpg" alt="Nadeesha Fernando" class="author-img">
+              <div class="author-info">
+                <h4>Nadeesha Fernando</h4>
+                <p>Class of 2020, Wellness Center Owner</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="slider-controls">
+          <button class="slider-prev" aria-label="Previous testimonial"><i class="fas fa-chevron-left"></i></button>
+          <div class="slider-dots"></div>
+          <button class="slider-next" aria-label="Next testimonial"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Section -->
+  <section class="cta-section" data-aos="fade-up">
+    <div class="cta-overlay"></div>
+    <div class="container">
+      <div class="cta-content">
+        <h2 class="cta-title">Begin Your Ayurvedic Journey Today</h2>
+        <p class="cta-text">Whether you're seeking healing or looking to become a practitioner, our doors are open to guide you on this transformative path.</p>
+        <div class="cta-buttons">
+          <a href="contact.html" class="btn btn-light">Schedule Consultation</a>
+          <a href="courses.html" class="btn btn-outline-light">View Courses</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-about">
+            <div class="footer-logo">
+              <!--
+              <img src="images/logo-white.png" alt="Malewana Logo">  -->
+              <h3>Malewana Ayurvedic College</h3>
+            </div>
+            <p class="footer-about-text">Preserving the ancient healing traditions of Sri Lanka while educating the next generation of Ayurvedic practitioners since 1920.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          
+          <div class="footer-col footer-links">
+            <h4 class="footer-title">Quick Links</h4>
+            <ul>
+              <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="aboutus.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+              <li><a href="courses.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+              <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+              <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-col footer-contact">
+            <h4 class="footer-title">Contact Us</h4>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <p>No. 123, Malewana Road, Kegalle, Sri Lanka</p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <p><a href="tel:+94112223344">+94 11 222 3344</a></p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <p><a href="mailto:info@malewanacollege.lk">info@malewanacollege.lk</a></p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <p>Mon-Sat: 8:00 AM - 6:00 PM<br>Sun: 9:00 AM - 1:00 PM</p>
+            </div>
+          </div>
+
+           <div class="footer-col footer-newsletter">
+  <h4 class="footer-title">Send a Mail</h4>
+  <p>Subscribe to receive updates on courses, workshops, and Ayurvedic insights.</p>
+  <!-- Direct email button -->
+  <a href="mailto:info@malewanacollege.lk?subject=Newsletter%20Subscription" class="btn btn-primary">
+    Send
+  </a>
+</div>
+     
+     
+
+
+
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-content">
+          <p>&copy; 2025 Malewana Ayurvedic College. All Rights Reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+  
+  <script>
+    // Initialize AOS animation library
+    AOS.init({
+      duration: 800,
+      easing: 'ease-in-out',
+      once: true
+    });
+
+</script>
+
+
+
+<script>
+        // Disable right-click
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+            alert('Right-click is disabled to protect our content.');
+        });
+
+        // Disable text selection
+        document.addEventListener('selectstart', function(e) {
+            e.preventDefault();
+        });
+
+        // Disable copy-paste shortcuts
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey && (e.key === 'c' || e.key === 'v' || e.key === 'u')) {
+                e.preventDefault();
+                alert('Copying, pasting, or viewing source is disabled.');
+            }
+        });
+    </script>
+
+    
+    <!-- // // Language switch logic
+    // function changeLanguage(lang) {
+    //   const currentPath = window.location.pathname;
+    //   const fileName = currentPath.split("/").pop();
+    //   const baseName = fileName.replace("-si", "").replace(".html", "");
+      
+    //   const newPage = lang === "si" 
+    //     ? `${baseName}-si.html`
+    //     : `${baseName}.html`;
+      
+    //   window.location.href = newPage;
+    // }
+
+    // // Set selected language option
+    // document.addEventListener("DOMContentLoaded", function() {
+    //   const langSelects = document.querySelectorAll(".lang-select");
+    //   const isSinhala = window.location.pathname.includes("-si");
+      
+    //   langSelects.forEach(select => {
+    //     select.value = isSinhala ? "si" : "en";
+    //   });
+    // }); -->
+  
+</body>
+</html>   

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us - Malewana Ayurvedic College</title>
+  <meta name="description" content="Learn about Malewana Ayurvedic College's history, mission, and dedicated team of Ayurvedic professionals.">
+  <!-- Global Styles -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Page-specific styles -->
+  <link rel="stylesheet" href="services.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Animate on Scroll -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+
+<style>
+        body {
+            user-select: none;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+        }
+    </style>
+
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-icon">
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="sticky-header">
+    <div class="header-container">
+      <div class="logo">
+       <div class="logo-text">
+          <h1>මලේවාන </h1>
+          <p>ආයුර්වේද විද්‍යාලය</p>
+        </div>
+      </div>
+
+      <button class="menu-btn" aria-label="Toggle navigation menu" onclick="toggleSidebar()">
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+
+   <nav class="main-nav">
+        <a href="index-si.html" data-page="index" class="nav-link active"><span>මුල් පිටුව</span></a>
+        <a href="aboutus-si.html" data-page="aboutus" class="nav-link"><span>අපි ගැන</span></a>
+        <a href="services-si.html" data-page="services" class="nav-link"><span>සේවාවන්</span></a>
+        <a href="courses-si.html" data-page="courses" class="nav-link"><span>පාචමාලා</span></a>
+        <a href="contact-si.html" data-page="contact" class="nav-link"><span>සම්බන්ධ වන්න</span></a>
+        <a href="gallery-si.html" data-page="gallery" class="nav-link"><span>ගැලරිය</span></a>
+        <div class="lang-switcher">
+          <select class="lang-select" onchange="changeLanguage(this.value)" aria-label="Language selector">
+            <option value="en">EN</option>
+            <option value="si">සිං</option>
+          </select>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <button class="close-btn" aria-label="Close sidebar" onclick="toggleSidebar()">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+  <div class="sidebar-nav">
+       <a href="index-si.html" data-page="index" class="nav-link active"><span>මුල් පිටුව</span></a>
+        <a href="aboutus-si.html" data-page="aboutus" class="nav-link"><span>අපි ගැන</span></a>
+        <a href="services-si.html" data-page="services" class="nav-link"><span>සේවාවන්</span></a>
+        <a href="courses-si.html" data-page="courses" class="nav-link"><span>පාචමාලා</span></a>
+        <a href="contact-si.html" data-page="contact" class="nav-link"><span>සම්බන්ධ වන්න</span></a>
+        <a href="gallery-si.html" data-page="gallery" class="nav-link"><span>ගැලරිය</span></a>
+      <div class="sidebar-lang">
+        <select class="lang-select" onchange="changeLanguage(this.value)" aria-label="Language selector">
+          <option value="en">EN</option>
+          <option value="si">සිං</option>
+        </select>
+      </div>
+    </div>
+    <div class="sidebar-footer">
+      <div class="sidebar-social">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+      <p>© 2025 Malewana Ayurvedic College</p>
+    </div>
+  </div>
+    
+
+    <!-- Treatment Services Section -->
+    <section class="treatments-section">  <!-- background image in css -->
+        <div class="section-header">
+            <h2 class="treatment-header">Specialized Treatments</h2>
+            <p>Personalized therapies for chronic conditions</p>
+        </div>
+
+        <div class="treatment-categories">
+            <button class="category-btn active" data-category="all">All Treatments</button>
+            <button class="category-btn" data-category="digestive">Digestive</button>
+            <button class="category-btn" data-category="neurological">Neurological</button>
+            <button class="category-btn" data-category="musculoskeletal">Musculoskeletal</button>
+            <button class="category-btn" data-category="detox">Detox</button>
+        </div>
+
+        <div class="treatment-grid">
+            <!-- Treatment 1 -->
+            <div class="treatment-card" data-category="digestive">
+                <div class="treatment-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h3>Irritable Bowel Syndrome</h3>
+                <p>45-day treatment program with herbal formulations and diet therapy</p>
+                <ul class="treatment-details">
+                    <li><i class="fas fa-clock"></i> 6 weeks duration</li>
+                    <li><i class="fas fa-star"></i> 92% success rate</li>
+                </ul>
+                <button class="treatment-btn">View Protocol</button>
+            </div>
+
+            <!-- Treatment 2 -->
+            <div class="treatment-card" data-category="neurological">
+                <div class="treatment-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3>Migraine Relief</h3>
+                <p>Shirodhara and nasal therapies with internal medications</p>
+                <ul class="treatment-details">
+                    <li><i class="fas fa-clock"></i> 3 weeks intensive</li>
+                    <li><i class="fas fa-star"></i> 85% symptom relief</li>
+                </ul>
+                <button class="treatment-btn">View Protocol</button>
+            </div>
+
+            <!-- Add more treatment cards following same pattern -->
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="section-header">
+            <h2 class="product-header">Our Medicinal Products</h2>
+            <p class="product-dis">Authentic Ayurvedic formulations</p>
+        </div>
+
+        <div class="product-categories">
+            <button class="product-cat-btn active" data-product-cat="all">All</button>
+            <button class="product-cat-btn" data-product-cat="herbal">Herbal</button>
+            <button class="product-cat-btn" data-product-cat="oil">Medicated Oils</button>
+            <button class="product-cat-btn" data-product-cat="tablet">Tablets</button>
+        </div>
+
+        <div class="product-grid">
+            <!-- Product 1 -->
+            <div class="product-card" data-product-cat="herbal">
+                <div class="product-badge">Bestseller</div>
+                <img src="images/0b606a6f-f768-4a9f-a7e7-f6bb41ecbbe2.jpeg" alt="Triphala Powder" class="product-image">
+                <h3 class="products">Triphala Churna</h3>
+                <p class="product-details">Detoxifying herbal powder blend</p>
+                <div class="product-actions">
+                    <span class="product-price">$18.99</span>
+                    <button class="product-btn">View Details</button>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="product-card" data-product-cat="oil">
+                <img src="images/1ea7c5bf-5d40-45a9-aa31-6f7dcef608a1.jpeg" alt="Mahanarayan Oil" class="product-image">
+                <h3 class="products">Mahanarayan Oil</h3>
+                <p class="product-details">Joint pain relief massage oil</p>
+                <div class="product-actions">
+                    <span class="product-price">$24.99</span>
+                    <button class="product-btn">View Details</button>
+                </div>
+            </div>
+
+            <!-- Add more product cards -->
+        </div>
+    </section>
+
+    <!-- Treatment Modal -->
+    <div id="treatmentModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modal-title">Treatment Protocol</h2>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+
+
+<!-- FOOTER -->
+  <footer class="footer">
+    <!-- Footer content same as your original code -->
+       <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-about">
+            <div class="footer-logo">
+              <!--
+              <img src="images/logo-white.png" alt="Malewana Logo">  -->
+              <h3>Malewana Ayurvedic College</h3>
+            </div>
+            <p class="footer-about-text">Preserving the ancient healing traditions of Sri Lanka while educating the next generation of Ayurvedic practitioners since 1920.</p>
+            <div class="footer-social">
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+              <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+          </div>
+          
+          <div class="footer-col footer-links">
+            <h4 class="footer-title">Quick Links</h4>
+            <ul>
+              <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="aboutus.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+              <li><a href="courses.html"><i class="fas fa-chevron-right"></i> Courses</a></li>
+              <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+              <li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li>
+              <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+            </ul>
+          </div>
+          
+          <div class="footer-col footer-contact">
+            <h4 class="footer-title">Contact Us</h4>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <p>No. 123, Malewana Road, Kegalle, Sri Lanka</p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone-alt"></i>
+              <p><a href="tel:+94112223344">+94 11 222 3344</a></p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <p><a href="mailto:info@malewanacollege.lk">info@malewanacollege.lk</a></p>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <p>Mon-Sat: 8:00 AM - 6:00 PM<br>Sun: 9:00 AM - 1:00 PM</p>
+            </div>
+          </div>
+
+           <div class="footer-col footer-newsletter">
+  <h4 class="footer-title">Send a Mail</h4>
+  <p>Subscribe to receive updates on courses, workshops, and Ayurvedic insights.</p>
+  <!-- Direct email button -->
+  <a href="mailto:info@malewanacollege.lk?subject=Newsletter%20Subscription" class="btn btn-primary">
+    Send
+  </a>
+</div>
+     
+     
+
+
+
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-content">
+          <p>&copy; 2025 Malewana Ayurvedic College. All Rights Reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- <script src="main.js"></script> -->
+  <script src="services.js"></script>
+   <script src="script.js"></script>
+  
+  <script>
+    // Initialize AOS animation library
+    AOS.init({
+      duration: 800,
+      easing: 'ease-in-out',
+      once: true
+    });
+    
+    // // Language switch logic
+    // function changeLanguage(lang) {
+    //   const currentPath = window.location.pathname;
+    //   const fileName = currentPath.split("/").pop();
+    //   const baseName = fileName.replace("-si", "").replace(".html", "");
+      
+    //   const newPage = lang === "si" 
+    //     ? `${baseName}-si.html`
+    //     : `${baseName}.html`;
+      
+    //   window.location.href = newPage;
+    // }
+
+    // // Set selected language option
+    // document.addEventListener("DOMContentLoaded", function() {
+    //   const langSelects = document.querySelectorAll(".lang-select");
+    //   const isSinhala = window.location.pathname.includes("-si");
+      
+    //   langSelects.forEach(select => {
+    //     select.value = isSinhala ? "si" : "en";
+    //   });
+    // });
+  </script>
+<script>
+        // Disable right-click
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+            alert('Right-click is disabled to protect our content.');
+        });
+
+        // Disable text selection
+        document.addEventListener('selectstart', function(e) {
+            e.preventDefault();
+        });
+
+        // Disable copy-paste shortcuts
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey && (e.key === 'c' || e.key === 'v' || e.key === 'u')) {
+                e.preventDefault();
+                alert('Copying, pasting, or viewing source is disabled.');
+            }
+        });
+    </script>
+
+</body>
+</html>
